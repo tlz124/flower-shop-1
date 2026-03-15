@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Florist | Fresh Flowers & Custom Arrangements</title>
+    <meta name="description" content="Your local florist for fresh flowers, custom arrangements, and same-day delivery.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Flowers_1.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">YOUR FLORIST</span>
+                <span class="logo-accent">Your Local Florist</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#gallery" class="nav-link">Our Work</a></li>
+                <li><a href="#occasions" class="nav-link">Occasions</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="tel:4805551234" class="nav-phone">(480) 555-1234</a>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu-close" id="mobileMenuClose">&times;</button>
+        <ul>
+            <li><a href="#home" class="mobile-menu-link">Home</a></li>
+            <li><a href="#gallery" class="mobile-menu-link">Our Work</a></li>
+            <li><a href="#occasions" class="mobile-menu-link">Occasions</a></li>
+            <li><a href="#contact" class="mobile-menu-link">Contact</a></li>
+        </ul>
+        <div class="mobile-menu-contact">
+            <a href="tel:4805551234" class="mobile-menu-phone">📞 (480) 555-1234</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">Your Local Premier Florist</div>
+            <h1 class="hero-title">
+                Fresh Blooms,<br>Beautiful Moments
+            </h1>
+            <p class="hero-subtitle">Handcrafted floral arrangements for every occasion, delivered with care to your door</p>
+            <div class="hero-buttons">
+                <a href="#gallery" class="btn btn-primary">View Our Work</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intro Strip -->
+    <div class="intro-strip">
+        <div class="container">
+            <div class="intro-strip-inner">
+                <div class="intro-item">
+                    <h4>Same-Day Delivery</h4>
+                    <p>Order by 12pm for same-day delivery</p>
+                </div>
+                <div class="intro-divider"></div>
+                <div class="intro-item">
+                    <h4>Locally Grown</h4>
+                    <p>Fresh flowers sourced from local growers</p>
+                </div>
+                <div class="intro-divider"></div>
+                <div class="intro-item">
+                    <h4>Custom Arrangements</h4>
+                    <p>Every bouquet made just for you</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our <span class="title-accent">Work</span></h2>
+                <p class="section-subtitle">A sample of our handcrafted arrangements</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600&h=450&fit=crop" alt="Rose arrangement">
+                    <div class="gallery-label">Rose Arrangements</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1487530811015-780780169c95?w=600&h=450&fit=crop" alt="Wedding flowers">
+                    <div class="gallery-label">Wedding Flowers</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=600&h=450&fit=crop" alt="Seasonal bouquets">
+                    <div class="gallery-label">Seasonal Bouquets</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1599598425947-5202edd56fdb?w=600&h=450&fit=crop" alt="Mixed arrangements">
+                    <div class="gallery-label">Mixed Arrangements</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1462275646964-a0e3386b89fa?w=600&h=450&fit=crop" alt="Sympathy flowers">
+                    <div class="gallery-label">Sympathy Flowers</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?w=600&h=450&fit=crop" alt="Gift bouquets">
+                    <div class="gallery-label">Gift Bouquets</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Occasions Section -->
+    <section class="occasions-section" id="occasions">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Shop by <span class="title-accent">Occasion</span></h2>
+                <p class="section-subtitle">The perfect arrangement for every moment</p>
+            </div>
+            <div class="occasions-grid">
+                <div class="occasion-card">
+                    <div class="occasion-icon">🎂</div>
+                    <h3>Birthday</h3>
+                    <p>Celebrate their special day</p>
+                </div>
+                <div class="occasion-card">
+                    <div class="occasion-icon">💝</div>
+                    <h3>Anniversary</h3>
+                    <p>Mark your love story</p>
+                </div>
+                <div class="occasion-card">
+                    <div class="occasion-icon">💐</div>
+                    <h3>Just Because</h3>
+                    <p>Brighten someone's day</p>
+                </div>
+                <div class="occasion-card">
+                    <div class="occasion-icon">💍</div>
+                    <h3>Weddings</h3>
+                    <p>Your dream day florals</p>
+                </div>
+                <div class="occasion-card">
+                    <div class="occasion-icon">🕊️</div>
+                    <h3>Sympathy</h3>
+                    <p>Honor their memory</p>
+                </div>
+                <div class="occasion-card">
+                    <div class="occasion-icon">🌿</div>
+                    <h3>Corporate</h3>
+                    <p>Office & event florals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours, Location & Social -->
+    <div class="info-section">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-block">
+                    <h4>Hours</h4>
+                    <p>
+                        Monday – Friday: 9am – 6pm<br>
+                        Saturday: 9am – 5pm<br>
+                        Sunday: 10am – 3pm
+                    </p>
+                </div>
+                <div class="info-divider"></div>
+                <div class="info-block">
+                    <h4>Location</h4>
+                    <p>
+                        123 Main Street<br>
+                        Scottsdale, AZ 85251<br>
+                        <a href="tel:4805551234">(480) 555-1234</a>
+                    </p>
+                </div>
+                <div class="info-divider"></div>
+                <div class="info-block">
+                    <h4>Follow Us</h4>
+                    <p>
+                        <a href="#">@YourFlorist</a><br>
+                        on Instagram & Facebook<br>
+                        for daily arrangements
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Google Maps Embed -->
+    <div class="map-section">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3328.5!2d-111.926!3d33.494!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDI5JzM4LjQiTiAxMTHCsDU1JzMzLjYiVw!5e0!3m2!1sen!2sus!4v1234567890"
+            width="100%"
+            height="350"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Our Location">
+        </iframe>
+    </div>
+
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get in <span class="title-accent">Touch</span></h2>
+                <p class="section-subtitle">We'd love to help with your floral needs</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Reach Out Anytime</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Visit Us</h4>
+                                <p>123 Main Street<br>Scottsdale, AZ 85251</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p><a href="tel:4805551234">(480) 555-1234</a><br>Mon–Sat: 9am–6pm</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p><a href="mailto:hello@yourflorist.com">hello@yourflorist.com</a><br>We reply within 24 hours</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number">
+                        </div>
+                        <div class="form-group">
+                            <select>
+                                <option value="">Select Occasion</option>
+                                <option>Wedding</option>
+                                <option>Birthday</option>
+                                <option>Anniversary</option>
+                                <option>Sympathy</option>
+                                <option>Just Because</option>
+                                <option>Corporate Event</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Tell us about your floral needs..." rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="form-submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo">YOUR FLORIST</h3>
+                    <p class="footer-tagline">Creating beautiful moments</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#gallery">Our Work</a></li>
+                        <li><a href="#occasions">Occasions</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#contact">Same-Day Delivery</a></li>
+                        <li><a href="#contact">Wedding Flowers</a></li>
+                        <li><a href="#contact">Corporate Events</a></li>
+                        <li><a href="#contact">Sympathy Arrangements</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Your Florist. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Flowers_1.js"></script>
+</body>
+</html>
